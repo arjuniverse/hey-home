@@ -2,6 +2,7 @@
 
 **Hey Home** is a next-generation smart home management platform that allows users to control, monitor, and automate all connected devices from a single, beautiful dashboard. Inspired by Apple's Home app and modern iPhone design principles, Hey Home provides a seamless smart home experience with real-time device monitoring, voice control, automation, and blockchain-powered family identity management.
 
+Whether it's lights, fans, air conditioners, TVs, smart locks, cameras, or voice assistants, Hey Home brings everything together into one secure and intuitive ecosystem.
 
 ---
 
